@@ -180,11 +180,11 @@ Screenshots are stored in the `screenshots/` directory:
 | Public Services | ![Services Page](screenshots/services.png) |
 | Customer Dashboard | ![Customer Dashboard](screenshots/customerdashboard.png) |
 | Customer Services | ![Customer Services](screenshots/customerservices.png) |
-| Book Appointment | ![Book Appointment](screenshots/customerbookings.png) |
+| Book Appointment | ![Book Appointment](screenshots/customerbooking.png) |
 | My Appointments | ![My Appointments](screenshots/customerappointments.png) |
 | Admin Dashboard | ![Admin Dashboard](screenshots/admindashboard.png) |
 | Manage Services | ![Manage Services](screenshots/adminservices.png) |
-| Manage Bookings | ![Manage Bookings](screenshots/adminbookings.png) |
+| Manage Bookings | ![Manage Bookings](screenshots/adminbooking.png) |
 | Manage Availability | ![Manage Availability](screenshots/adminavailability.png) |
 
 
