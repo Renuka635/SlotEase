@@ -1,0 +1,211 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-main {
+  flex: 1;
+}
+
+.se-header {
+  border-bottom: 1px solid var(--se-border);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+}
+
+.se-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--se-navy);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+}
+
+.se-brand:hover {
+  color: var(--se-purple);
+}
+
+.se-brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 0.65rem;
+  background: linear-gradient(135deg, var(--se-navy), var(--se-purple));
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.se-nav-link {
+  color: #4b5575;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  padding: 0.45rem 0.8rem !important;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.se-nav-link:hover {
+  color: var(--se-navy);
+  background-color: #f1effb;
+}
+
+.se-nav-link.active {
+  color: var(--se-purple) !important;
+  background-color: #efeafd;
+  font-weight: 600;
+}
+
+.se-eyebrow {
+  color: var(--se-purple-soft);
+  letter-spacing: 0.11em;
+}
+
+.se-heading {
+  color: var(--se-navy);
+  letter-spacing: -0.025em;
+}
+
+.se-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-color: #493589;
+  background: linear-gradient(100deg, #2b2d6e, #6747ad);
+  color: #fff;
+  font-weight: 600;
+}
+
+.se-btn-primary:hover,
+.se-btn-primary:focus {
+  border-color: #302663;
+  background: linear-gradient(100deg, #212257, #573995);
+  color: #fff;
+}
+
+.se-btn-outline {
+  border-color: #d6daea;
+  color: var(--se-navy);
+  font-weight: 600;
+  background: #fff;
+}
+
+.se-btn-outline:hover {
+  border-color: var(--se-purple);
+  color: var(--se-purple);
+  background: #f8f6fe;
+}
+
+.se-surface-card {
+  border: 1px solid var(--se-border);
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 0.5rem 1.75rem rgba(24, 37, 79, 0.05);
+}
+
+.se-stat-card {
+  border: 1px solid var(--se-border);
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 0.45rem 1.4rem rgba(24, 37, 79, 0.05);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.se-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.85rem 2rem rgba(24, 37, 79, 0.08);
+}
+
+.se-stat-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.8rem;
+  background: #f1edfc;
+  color: var(--se-purple);
+}
+
+.se-hero {
+  border-radius: 1.5rem;
+  color: #fff;
+  background:
+    radial-gradient(circle at 88% 15%, rgba(166, 121, 255, 0.44), transparent 36%),
+    radial-gradient(circle at 12% 90%, rgba(92, 134, 255, 0.25), transparent 35%),
+    linear-gradient(135deg, #16224b 0%, #2d2565 55%, #5b3ea2 100%);
+  box-shadow: 0 1.5rem 3.5rem rgba(22, 34, 75, 0.16);
+}
+
+.se-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.se-badge-confirmed {
+  background: #e7f6ee;
+  color: #166534;
+}
+
+.se-badge-completed {
+  background: #ebe9fe;
+  color: #4c2e9c;
+}
+
+.se-badge-cancelled {
+  background: #fdecec;
+  color: #991b1b;
+}
+
+.se-slot-btn {
+  min-width: 112px;
+  border: 1px solid #d9deec;
+  border-radius: 0.7rem;
+  background: #fff;
+  color: var(--se-navy);
+  font-weight: 600;
+  padding: 0.6rem 0.85rem;
+  transition: all 0.15s ease;
+}
+
+.se-slot-btn:hover:not(:disabled) {
+  border-color: var(--se-purple);
+  background: #f5f2fd;
+  color: var(--se-purple);
+}
+
+.se-slot-btn.selected {
+  border-color: var(--se-purple);
+  background: linear-gradient(100deg, #2b2d6e, #6747ad);
+  color: #fff;
+  box-shadow: 0 0.45rem 1rem rgba(91, 63, 166, 0.22);
+}
+
+.se-slot-btn:disabled {
+  background: #f3f4f8;
+  color: #9ca3b8;
+  border-color: #e9ecf4;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.se-spinner {
+  color: var(--se-purple);
+}
+
+.se-empty-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 1rem;
+  background: #f1edfc;
+  color: var(--se-purple);
+}
